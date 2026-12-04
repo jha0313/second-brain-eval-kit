@@ -84,6 +84,10 @@ uv run --project $SE skill-eval run suites/my-suite/suite.yaml -k 3 -j 6 --max-u
 
 "차이를 검출하지 못함"은 "효과 없음"이 아니라 "이 케이스·반복 수로는 차이를 확신할 수 없다"는 뜻입니다.
 
+## PR 리뷰
+
+PR은 [REVIEW.md](REVIEW.md)의 규칙(`R-01`…)과 검사 명령으로 리뷰합니다. 규칙을 쓴 지적에는 규칙 ID를 붙입니다.
+
 ## 한계
 
 - 프로토타입입니다. 강의에서 더 고도화된 버전을 다룹니다.
